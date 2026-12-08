@@ -1,0 +1,152 @@
+{
+ "calibration": [
+  {
+   "checkpoint": "npe_zeus21_v1_z9_k800_n10000_bright9_seed42.pt",
+   "coverage68": [
+    0.665,
+    0.691,
+    0.677,
+    0.694
+   ],
+   "coverage95": [
+    0.943,
+    0.94,
+    0.942,
+    0.95
+   ],
+   "width68_prior": [
+    0.305,
+    0.215,
+    0.524,
+    0.283
+   ],
+   "tarp_max_deviation_4param": 0.0257
+  },
+  {
+   "checkpoint": "npe_zeus21_v1_z9_k800_n10000_bright9_seed43.pt",
+   "coverage68": [
+    0.662,
+    0.68,
+    0.683,
+    0.684
+   ],
+   "coverage95": [
+    0.95,
+    0.944,
+    0.947,
+    0.944
+   ],
+   "width68_prior": [
+    0.307,
+    0.214,
+    0.535,
+    0.284
+   ],
+   "tarp_max_deviation_4param": 0.0162
+  },
+  {
+   "checkpoint": "npe_zeus21_v1_z9_k800_n10000_bright9_seed44.pt",
+   "coverage68": [
+    0.688,
+    0.688,
+    0.675,
+    0.69
+   ],
+   "coverage95": [
+    0.956,
+    0.946,
+    0.95,
+    0.946
+   ],
+   "width68_prior": [
+    0.315,
+    0.216,
+    0.531,
+    0.282
+   ],
+   "tarp_max_deviation_4param": 0.0267
+  }
+ ],
+ "note": "sigmaUV inferred jointly but marginalized out of every reported quantity",
+ "mock": {
+  "count": {
+   "sigma8": {
+    "median": 0.8476798853134186,
+    "sigma68": 0.10837534559666545,
+    "truth": 0.825,
+    "pull": 0.20927163081744782
+   },
+   "Omega_m": {
+    "median": 0.33485238206931955,
+    "sigma68": 0.08229822039408236,
+    "truth": 0.31,
+    "pull": 0.3019795804856379
+   },
+   "log10_epsstar": {
+    "median": -1.020313164857395,
+    "sigma68": 0.36557100585238794,
+    "truth": -1.0,
+    "pull": -0.05556557968822408
+   },
+   "alphastar": {
+    "median": 0.5859684541703494,
+    "sigma68": 0.2684649526917047,
+    "truth": 0.5,
+    "pull": 0.32022226107507
+   }
+  },
+  "shape": {
+   "sigma8": {
+    "median": 0.8726233429131031,
+    "sigma68": 0.07391914202087624,
+    "truth": 0.825,
+    "pull": 0.6442626579682611
+   },
+   "Omega_m": {
+    "median": 0.30122583720051044,
+    "sigma68": 0.029508502195655317,
+    "truth": 0.31,
+    "pull": -0.2973435500491592
+   },
+   "log10_epsstar": {
+    "median": -1.1127351092240272,
+    "sigma68": 0.3767015496850783,
+    "truth": -1.0,
+    "pull": -0.2992690349117849
+   },
+   "alphastar": {
+    "median": 0.39426711712020474,
+    "sigma68": 0.14256141469109831,
+    "truth": 0.5,
+    "pull": -0.741665499805098
+   }
+  },
+  "joint": {
+   "sigma8": {
+    "median": 0.9054869963205232,
+    "sigma68": 0.0561901254757714,
+    "truth": 0.825,
+    "pull": 1.432404637630297
+   },
+   "Omega_m": {
+    "median": 0.3063968819206919,
+    "sigma68": 0.03007392256056421,
+    "truth": 0.31,
+    "pull": -0.11980871707213969
+   },
+   "log10_epsstar": {
+    "median": -1.3076929980990775,
+    "sigma68": 0.1772301986973307,
+    "truth": -1.0,
+    "pull": -1.7361205954779064
+   },
+   "alphastar": {
+    "median": 0.4686331790208237,
+    "sigma68": 0.08571696263830247,
+    "truth": 0.5,
+    "pull": -0.3659348163272424
+   }
+  }
+ },
+ "mock_dir": "deepsets/runs/zeus21_z9/inference_k800_bright9_ens"
+}

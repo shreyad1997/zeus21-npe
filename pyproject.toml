@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zeus21-npe"
+version = "0.1.0"
+description = "Neural posterior estimation of cosmology from high-z galaxy catalogues: zeus21 UVLF + Deep Sets"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "numpy",
+    "scipy",
+    "torch",
+    "zuko",
+    "emcee",
+    "corner",
+    "matplotlib",
+    "tarp",
+    # survey grid, selection and noise model
+    "px2cosmo @ git+https://github.com/changhoonhahn/px2cosmo@4cd50fa",
+    # halo-model UVLF
+    "zeus21 @ git+https://github.com/julianbmunoz/zeus21@9f2d2105e99e74096092e2061082a79c3f85eaca",
+]
+
+[tool.setuptools]
+packages = ["zeus21_npe"]
+
+[tool.setuptools.package-data]
+zeus21_npe = ["*.json"]

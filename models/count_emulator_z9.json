@@ -1,0 +1,10 @@
+{
+  "redshift": 9,
+  "n_test": 1000,
+  "rms_frac_error": 0.00230493419803679,
+  "median_abs_frac_error": 0.0015549659729003906,
+  "p95_abs_frac_error": 0.004426049999892712,
+  "median_error_over_poisson": 0.03813721239566803,
+  "p95_error_over_poisson": 0.22248509526252747,
+  "note": "errors are in log lambda (fractional); error_over_poisson = |dlog lambda| * sqrt(lambda)"
+}

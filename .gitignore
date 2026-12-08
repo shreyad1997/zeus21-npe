@@ -1,0 +1,15 @@
+# large outputs: training sets, run directories (put on Zenodo / Drive)
+data/
+runs/
+*.npy
+*.npz
+# checkpoints, except the final shipped models
+*.pt
+!models/*.pt
+
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+slurm-*.out
